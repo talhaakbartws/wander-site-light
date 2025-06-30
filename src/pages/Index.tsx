@@ -339,7 +339,7 @@ const Index = () => {
                   "CrashReporting",
                 ],
                 gradient: "from-black-500 to-pink-500",
-                image: "/src/assets/centropix.png", // Replace with your image path
+                image: "./src/assets/centropix.png", // Replace with your image path
                 iosUrl: "https://apps.apple.com/app/YOUR_IOS_APP_ID",
                 androidUrl:
                   "https://play.google.com/store/apps/details?id=YOUR_ANDROID_PACKAGE",
